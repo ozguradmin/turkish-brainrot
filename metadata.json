@@ -1,0 +1,5 @@
+{
+  "name": "AI Brainrot Video Generator",
+  "description": "This application uses Google Gemini and ElevenLabs to transform a news article into a short, engaging 'brainrot' style video with synchronized Turkish voiceover and text, suitable for platforms like TikTok or Shorts.",
+  "requestFramePermissions": []
+}
